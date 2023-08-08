@@ -46,3 +46,44 @@
     DELETE
 
         • Logged in users can click on their comment in their manage comments page to delete or just do it on the post details page the comment is on
+
+## Future Features
+
+----- Table: Favorites -----
+
+    GET
+
+        • Logged in users can see their favorite'd posts on their profile page
+
+
+    POST
+
+        • Logged in users can click on a heart on either the post card of landing page or the post details page to add the post to their favorites
+
+    PATCH
+
+        • 
+
+    DELETE
+
+        • Logged in users can remove favorites from their favorites page on the profile page with a remove button
+
+----- Table: User Albums -----
+
+    GET
+
+        • Users can see their albums on their favorite's page
+
+
+    POST
+
+        • Users can click on a folder button to make a new album
+        • Then, for posts they favorite, they can put them into any of the folders they've made
+
+    PATCH
+
+        • 
+
+    DELETE
+
+        • Logged in users can delete their albums via a button on the favorite's album page
