@@ -1,0 +1,1 @@
+Diagram of current schema: https://drawsql.app/teams/james-askelson-team/diagrams/jif-u-can 
