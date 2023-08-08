@@ -1,0 +1,1 @@
+Jif-u-can is an image and gif hosting site where users can post their favorite images or gifs, put them into albums, while also being able to make comments on other people's posts, making likes to both posts and comments while also being able to favorite posts and create favorites folders as well.
