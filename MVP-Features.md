@@ -60,17 +60,16 @@
 
         • Logged in users can remove favorites from their favorites page on the profile page with a remove button
 
------ Table: User Albums -----
+----- Table: Likes -----
 
     GET
 
-        • Users can see their albums on their favorite's page
+        • Users can see a posts total likes on the post details page along with all posts
 
 
     POST
 
-        • Users can click on a folder button to make a new album
-        • Then, for posts they favorite, they can put them into any of the folders they've made
+        • Users can like a post on post details
 
     PATCH
 
@@ -78,4 +77,4 @@
 
     DELETE
 
-        • Logged in users can delete their albums via a button on the favorite's album page
+        • Users can unlike a post on post details
